@@ -1,6 +1,8 @@
 ---
-name: Notion搬家
-description: 把 Notion 全量导出的内容合并进本地 Obsidian/markdown 笔记库：清洗文件名、修复图片路径、重建内部链接。当用户说「帮我从 Notion 搬家」「合并 Notion 导出」「迁移 Notion」时使用。
+name: heshu-notion-migrate
+description: |
+  Notion 搬家：把 Notion 全量导出的内容合并进本地 Obsidian/markdown 笔记库：清洗文件名、修复图片路径、重建内部链接。当用户说「帮我从 Notion 搬家」「合并 Notion 导出」「迁移 Notion」时使用。
+  Migrate a full Notion export into a local Obsidian vault. Trigger: "migrate my Notion to Obsidian".
 ---
 
 # Notion 搬家：全量迁入本地笔记库

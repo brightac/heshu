@@ -1,6 +1,8 @@
 ---
-name: 无脑收件箱
-description: 把收件箱（Inbox）里没分类的笔记按 PARA 分进四个文件夹。当用户说「整理我的收件箱」「帮我分一下 Inbox」「清一下收件箱」时使用。
+name: heshu-inbox
+description: |
+  无脑收件箱：把收件箱（Inbox）里没分类的笔记按 PARA 分进四个文件夹。当用户说「整理我的收件箱」「帮我分一下 Inbox」「清一下收件箱」时使用。
+  Sort unprocessed Obsidian inbox notes into PARA folders. Trigger: "sort my inbox", "clean up my Obsidian inbox".
 ---
 
 # 无脑收件箱：AI 分拣收件箱

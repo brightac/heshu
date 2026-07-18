@@ -22,7 +22,13 @@
 
 **没有笔记库的**：先下载 [Obsidian](https://obsidian.md)（免费）。然后回到本页最上面，点绿色 **Code** 按钮 → **Download ZIP**，下载后解压，里面的「PARA起步模板」文件夹就是你的笔记库——打开 Obsidian，选「**打开文件夹作为仓库**」，选中它，五个文件夹都建好了。（手机上操作麻烦，这一步建议在电脑上做，五分钟。）
 
-**会用终端的**（Claude Code）：把 `skills/` 下的文件夹复制到 `~/.claude/skills/`，然后在你的笔记库目录里对 AI 说「整理我的收件箱」。用 Codex 或其他终端 AI 的，直接把对应 SKILL.md 的内容当开场白贴给它，一样好使。
+**会用终端的**：一条命令装好（Claude Code / Codex 等主流终端 AI 通用）：
+
+```bash
+npx -y skills add brightac/heshu -g --all
+```
+
+然后在你的笔记库目录里对 AI 说「整理我的收件箱」。不想用命令的，也可以手动把 `skills/` 下的文件夹复制到 `~/.claude/skills/`（Claude Code），或直接把对应 SKILL.md 的内容当开场白贴给任何终端 AI，一样好使。
 
 **不会终端的**：打开任何 AI（Claude / ChatGPT / 豆包），把对应「**傻瓜版**」里的内容整段复制粘贴进去，照它说的做，手机上也能用。真的就这么简单。
 
