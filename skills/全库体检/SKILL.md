@@ -1,6 +1,8 @@
 ---
 name: heshu-checkup
-description: 全库体检：扫描整个笔记库，产出健康度报告（积灰分区、过时索引、垃圾文件、零引用附件）和按优先级排序的清理建议。当用户说「体检我的笔记库」「vault 健康检查」「我的库乱不乱」时使用。Full vault health checkup with prioritized cleanup list. Trigger: "vault checkup", "health check my vault".
+description: |
+  全库体检：扫描整个笔记库，产出健康度报告（积灰分区、过时索引、垃圾文件、零引用附件）和按优先级排序的清理建议。当用户说「体检我的笔记库」「vault 健康检查」「我的库乱不乱」时使用。
+  Full vault health checkup with prioritized cleanup list. Trigger: "vault checkup", "health check my vault".
 ---
 
 # 全库体检：笔记库健康度报告
